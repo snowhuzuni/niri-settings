@@ -2,6 +2,7 @@
 name = "niri-settings"
 version = "2026.12.20-5"
 edition = "2024"
+license = "GPL-3.0-or-later"
 description = "Grafische Einstellungen für den niri-Compositor"
 
 [dependencies]

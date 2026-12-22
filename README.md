@@ -39,6 +39,10 @@ An existing config is backed up to `~/.config/niri.bak-<time>` first.
 
 This project is not related to [stefonarch/niri-settings](https://github.com/stefonarch/niri-settings), which has the same name.
 
+## License
+
+GPL-3.0-or-later, see `LICENSE`.
+
 ## Deutsch
 
-Grafische Einstellungen für niri: Bildschirme mit Profilen, Eingabegeräte, Layout, Animationen, Tasten, Fensterregeln, Autostart, Schrift und Icons, Noctalia, dazu Import und Export für einen neuen Rechner. Die App ändert die echten KDL-Dateien und behält Kommentare und Formatierung. Bauen mit `cargo build --release`, die Sprache richtet sich nach dem System.
+Grafische Einstellungen für niri: Bildschirme mit Profilen, Eingabegeräte, Layout, Animationen, Tasten, Fensterregeln, Autostart, Schrift und Icons, Noctalia, dazu Import und Export für einen neuen Rechner. Die App ändert die echten KDL-Dateien und behält Kommentare und Formatierung. Bauen mit `cargo build --release`, die Sprache richtet sich nach dem System. Lizenz: GPL-3.0-or-later.
