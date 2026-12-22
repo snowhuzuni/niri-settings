@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Niri Settings
+Comment=Settings for the niri compositor
+Comment[de]=Einstellungen für den niri-Compositor
+Exec=niri-settings
+Icon=niri-settings
+Terminal=false
+Categories=Settings;DesktopSettings;GTK;
+StartupWMClass=dev.niri.Settings
+X-AppImage-Version=2026.10.28
